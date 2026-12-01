@@ -16,7 +16,6 @@
 ---
 
 ## 🛠️ Tech Stack
-
 **Frontend:** React, Angular, Vue, Next.js, Tailwind CSS, MUI  
 **Backend:** Node.js, Express, Ruby on Rails  
 **Mobile:** React Native, NativeBase  
