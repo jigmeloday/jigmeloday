@@ -14,7 +14,6 @@
 - 🏢 Currently working as a Full Stack Developer
 - 🎯 Focused on scalable web & mobile applications
 ---
-
 ## 🛠️ Tech Stack
 **Frontend:** React, Angular, Vue, Next.js, Tailwind CSS, MUI  
 **Backend:** Node.js, Express, Ruby on Rails  
